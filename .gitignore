@@ -1,0 +1,12 @@
+.lake/
+.lean/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.trace
+*.ndjson
+*.log
+*.zip
+.DS_Store
+.vscode/
