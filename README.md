@@ -177,4 +177,8 @@ Please cite the mathematical article when referring to its results:
 
 The Lean formalization was initiated by Błażej Wróbel and was developed with substantial assistance from AI coding agents, including implementation of proof terms, construction of alternative formal arguments, and development and execution of verification checks. This describes the formalization process separately from the authorship of the mathematical article. For AI assistance in the underlying mathematical research, see the AI statement in the article itself.
 
-The formalization has not yet been assigned a repository license.
+Machine-readable citation metadata is available in [CITATION.cff](CITATION.cff). The preferred citation is the mathematical article listed above.
+
+## License
+
+The Lean formalization is licensed under the [Apache License, Version 2.0](LICENSE) (SPDX: `Apache-2.0`). This license applies to the repository's formalization; it does not change the license of the mathematical article or of third-party dependencies.

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the mathematical article as below and acknowledge the Lean repository."
+title: "Dimension-free bounds for Hardy–Littlewood maximal functions over unconditional convex bodies: Lean 4 formalization"
+type: software
+authors:
+  - name: "Unconditional-Lean contributors"
+contact:
+  - family-names: "Wróbel"
+    given-names: "Błażej"
+version: "1.0.0-rc2"
+license: Apache-2.0
+repository-code: "https://github.com/wrobelbla/Unconditional-Lean."
+preferred-citation:
+  type: article
+  title: "Dimension-free bounds for Hardy–Littlewood maximal functions over unconditional convex bodies"
+  authors:
+    - family-names: "Mirek"
+      given-names: "Mariusz"
+    - family-names: "Niksiński"
+      given-names: "Jakub"
+    - family-names: "Szarek"
+      given-names: "Tomasz Z."
+    - family-names: "Wróbel"
+      given-names: "Błażej"
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.25621"
+  url: "https://arxiv.org/abs/2612.25621"
