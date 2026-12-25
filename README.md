@@ -74,6 +74,8 @@ These are the standard Lean foundations for classical mathematics, not assumptio
 
 ## Verification
 
+The repository includes a [GitHub Actions workflow](.github/workflows/verify.yml) that builds the formalization with the pinned toolchain and runs `verify.sh --nanoda`. It is configured to run on pushes to `main`, version tags, pull requests to `main`, and manual dispatch. The workflow uses a fresh project build, the Mathlib dependency cache, and read-only repository permissions.
+
 The following checks succeeded for RC2:
 
 | Check | Result |
