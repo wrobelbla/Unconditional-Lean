@@ -7,9 +7,9 @@ authors:
 contact:
   - family-names: "Wróbel"
     given-names: "Błażej"
-version: "1.0.0-rc2"
+version: "1.0.0"
 license: Apache-2.0
-repository-code: "https://github.com/wrobelbla/Unconditional-Lean."
+repository-code: "https://github.com/wrobelbla/Unconditional-Lean"
 preferred-citation:
   type: article
   title: "Dimension-free bounds for Hardy–Littlewood maximal functions over unconditional convex bodies"

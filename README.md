@@ -3,7 +3,7 @@
 A complete Lean 4 formalization of the numbered theorems, propositions, lemmas and corollaries in the article by **Mariusz Mirek, Jakub Niksiński, Tomasz Z. Szarek and Błażej Wróbel**.
 
 **Paper:** [arXiv:2612.25621](https://arxiv.org/abs/2612.25621) (2026)  
-**Formalization:** RC2 · Lean 4.36.0 · Mathlib v4.36.0
+**Formalization:** v1.0.0 (RC2 proof sources) · Lean 4.36.0 · Mathlib v4.36.0
 
 The formalization has no `sorry`-based proofs and uses no additional mathematical axioms. The main results have been checked by Lean's kernel and independently by Nanoda.
 
@@ -42,13 +42,13 @@ The conclusion does not assume any of the geometric or analytic estimates used i
 Install Lean via [elan](https://github.com/leanprover/elan) (or provide the matching toolchain on your `PATH`), as well as Git and Bash. The [toolchain file](lean-toolchain) and [Lake manifest](lake-manifest.json) pin Lean, Mathlib and the exact revisions of its dependencies. No other mathematical library or manuscript source is required.
 
 ```bash
-git clone https://github.com/wrobelbla/Unconditional-Lean..git Unconditional-Lean
+git clone https://github.com/wrobelbla/Unconditional-Lean.git
 cd Unconditional-Lean
 lake exe cache get
 lake --wfail build
 ```
 
-The cache command is optional if Mathlib and its dependencies are already built. Allow sufficient disk space for the toolchain and Mathlib. The repository name currently ends in a period, so the two consecutive periods before `git` in the clone URL are intentional.
+The cache command is optional if Mathlib and its dependencies are already built. Allow sufficient disk space for the toolchain and Mathlib. To reproduce the first release exactly, run `git checkout v1.0.0` before building.
 
 To check the formal statements, create a file called `Reader.lean` in the project directory:
 
@@ -74,9 +74,9 @@ These are the standard Lean foundations for classical mathematics, not assumptio
 
 ## Verification
 
-The repository includes a [GitHub Actions workflow](.github/workflows/verify.yml) that builds the formalization with the pinned toolchain and runs `verify.sh --nanoda`. It is configured to run on pushes to `main`, version tags, pull requests to `main`, and manual dispatch. The workflow uses a fresh project build, the Mathlib dependency cache, and read-only repository permissions.
+The repository includes a [GitHub Actions workflow](.github/workflows/verify.yml) that builds the formalization with the pinned toolchain and runs `verify.sh --nanoda`. It is configured to run on pushes to `main`, version tags, pull requests to `main`, and manual dispatch. The workflow uses a fresh project build, the Mathlib dependency cache, and read-only repository permissions. See the [workflow runs](https://github.com/wrobelbla/Unconditional-Lean/actions/workflows/verify.yml).
 
-The following checks succeeded for RC2:
+The following checks succeeded for the RC2 proof sources included unchanged in v1.0.0:
 
 | Check | Result |
 |---|---|
