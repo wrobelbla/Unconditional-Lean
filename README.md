@@ -56,7 +56,7 @@ for nonempty compact sets $A,B$ and $0<\theta<1$. This formulation allows singul
 
 ## Building and checking
 
-The [v1.0.0 proof sources](https://github.com/wrobelbla/Unconditional-Lean/tree/v1.0.0) use Lean 4.36.0 and Mathlib v4.36.0. With [elan](https://github.com/leanprover/elan), Git and Bash installed, run
+Version 1.0.1 includes the verification scripts and the unchanged proofs from v1.0.0. It uses Lean 4.36.0 and Mathlib v4.36.0. With [elan](https://github.com/leanprover/elan), Git and Bash installed, run
 
 ```bash
 git clone https://github.com/wrobelbla/Unconditional-Lean.git

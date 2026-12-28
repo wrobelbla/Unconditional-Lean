@@ -2,7 +2,7 @@
 
 ## Reproduce the checks
 
-Run the following from the repository root on Linux with [elan](https://github.com/leanprover/elan), Git, Bash and [bubblewrap](https://github.com/containers/bubblewrap) installed. The [toolchain](lean-toolchain) and [manifest](lake-manifest.json) pin Lean 4.36.0, Mathlib v4.36.0 and the dependency revisions.
+For the exact v1.0.1 sources, use the release archive or run `git checkout v1.0.1` in a clean clone. Run the following from the repository root on Linux with [elan](https://github.com/leanprover/elan), Git, Bash and [bubblewrap](https://github.com/containers/bubblewrap) installed. The [toolchain](lean-toolchain) and [manifest](lake-manifest.json) pin Lean 4.36.0, Mathlib v4.36.0 and the dependency revisions.
 
 ```bash
 lake exe cache get
@@ -15,7 +15,7 @@ The cache download is optional if the dependencies have already been built. `bas
 
 ### What was checked
 
-The [standard run](https://github.com/wrobelbla/Unconditional-Lean/actions/runs/51857729793) used the [v1.0.0 sources](https://github.com/wrobelbla/Unconditional-Lean/tree/v1.0.0). The [paranoid run](https://github.com/wrobelbla/Unconditional-Lean/actions/runs/52256141003) used [the same library and build configuration](https://github.com/wrobelbla/Unconditional-Lean/compare/v1.0.0...52863beb49caccbfce29ba4f3ea08f17d4a4f00b) with the extra verification files. To reproduce both, check out [the latter commit](https://github.com/wrobelbla/Unconditional-Lean/tree/52863beb49caccbfce29ba4f3ea08f17d4a4f00b). The original tag predates the paranoid scripts.
+The [standard run](https://github.com/wrobelbla/Unconditional-Lean/actions/runs/51857729793) used the [v1.0.0 sources](https://github.com/wrobelbla/Unconditional-Lean/tree/v1.0.0). The [paranoid run](https://github.com/wrobelbla/Unconditional-Lean/actions/runs/52256141003) used [the same library and build configuration](https://github.com/wrobelbla/Unconditional-Lean/compare/v1.0.0...52863beb49caccbfce29ba4f3ea08f17d4a4f00b) with the extra verification files. Release v1.0.1 includes both sets of scripts. The Lean proof sources are unchanged from v1.0.0.
 
 | Check | Scope and result |
 |---|---|
