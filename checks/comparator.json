@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Unconditional",
+  "theorem_names": ["Unconditional.theorem11", "Unconditional.theorem12", "Unconditional.main"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
